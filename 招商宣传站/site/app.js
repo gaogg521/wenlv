@@ -109,7 +109,6 @@
     dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
     dialog.addEventListener('close', () => { if (!dialogs.some(d => d.open)) { document.body.classList.remove('modal-open'); if (returnFocus && returnFocus.isConnected) returnFocus.focus({preventScroll:true}); } });
   });
-  document.querySelectorAll('[data-experience]').forEach(button => button.addEventListener('click', () => openDialog(document.querySelector('#experience-dialog'), button)));
   const stories = {
   "heritage": {
     "title": "沿着建筑，读懂一段时光。",
